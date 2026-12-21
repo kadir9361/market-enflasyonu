@@ -16,8 +16,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 300
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
       - env:
@@ -26,6 +26,7 @@ jobs:
       - run: |
           git config user.name "fiyat-botu"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          [ -d data ] || exit 0
           git add data/
           git commit -m "Geçmiş fiyatlar" || exit 0
           git pull --rebase && git push

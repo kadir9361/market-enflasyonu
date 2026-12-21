@@ -26,8 +26,8 @@ jobs:
       matrix:
         parca: [1, 2, 3, 4]
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
       - name: Fiyatları topla
@@ -43,6 +43,7 @@ jobs:
         run: |
           git config user.name "fiyat-botu"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          [ -d data ] || exit 0
           git add data/
           git commit -m "Fiyatlar: $(TZ=Europe/Istanbul date +%F) parça ${{ matrix.parca }}" || exit 0
           for i in 1 2 3 4 5; do git pull --rebase && git push && break; sleep $((RANDOM % 20 + 5)); done
