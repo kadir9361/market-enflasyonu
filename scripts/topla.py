@@ -54,6 +54,9 @@ def main():
         i, n = map(int, a.parca.split("/"))
         secili = secili[i - 1::n]
         ek = f"-p{i}"
+    if not secili:
+        print("Bu parçaya düşen il yok.")
+        return
 
     cikti = pathlib.Path(a.cikti) if a.cikti else KOK / f"data/gunluk/{bugun[:4]}/{bugun}{ek}.csv.gz"
     cikti.parent.mkdir(parents=True, exist_ok=True)
