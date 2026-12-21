@@ -1,0 +1,870 @@
+plaka,il,market,sube_id,sube_adi,mesafe_m
+1,Adana,a101,a101-C577,Turhan Cemal Beriker Seyhan Adana,181
+1,Adana,a101,a101-K814,Adliye Seyhan Adana,193
+1,Adana,bim,bim-W060,Kayalıbağ  Seyhan  Adana,231
+1,Adana,bim,bim-W085,Reşatbey  Seyhan  Adana,240
+1,Adana,sok,sok-1013,Adana Beşocak Mağazas,503
+1,Adana,sok,sok-8655,Adana Reşatbey Merkez,637
+1,Adana,migros,migros-3028,Adana Küçüksaat M Migros,739
+1,Adana,migros,migros-6179,Mjet Reşatbey Adana,747
+1,Adana,carrefour,carrefour-3677,Adana Seyhan Çınarlı,781
+1,Adana,tarim_kredi,tarim_kredi-5497,Adana Seyhan Döşeme,1081
+1,Adana,carrefour,carrefour-5177,Adana Gazıpaşa Mını,1082
+1,Adana,tarim_kredi,tarim_kredi-6562,Adana Yüreğir Yavuzlar,1829
+2,Adıyaman,bim,bim-T512,Itfaiyeadıyamanmerkez,504
+2,Adıyaman,a101,a101-6455,Yavuz Selim Adıyaman,581
+2,Adıyaman,a101,a101-I642,Abdullah Avcı Merkez Merkez Adıyaman,607
+2,Adıyaman,bim,bim-V563,Kadirmiroğlumerkezadıyaman,695
+2,Adıyaman,sok,sok-9790,Adıyaman Yavuz Selim,696
+2,Adıyaman,sok,sok-13118,Adıyaman Haydar Efendi,713
+2,Adıyaman,tarim_kredi,tarim_kredi-5870,Adıyaman Merkez Yeşilyurt,1133
+2,Adıyaman,tarim_kredi,tarim_kredi-7702,Adıyaman Merkez Kayalık,1297
+2,Adıyaman,migros,migros-10206,Siteler Mh Adıyaman M Migros,2353
+2,Adıyaman,migros,migros-5048,Atatürk Bulvarı  Adıyaman Mm,2372
+3,Afyonkarahisar,a101,a101-G995,Uzun Çarşı Merkez Afyonkarahisar,135
+3,Afyonkarahisar,sok,sok-13842,Afyon Milli Birlik Cad,270
+3,Afyonkarahisar,sok,sok-7846,Afyon Karaman,352
+3,Afyonkarahisar,tarim_kredi,tarim_kredi-5044,Afyon Imaret Market,412
+3,Afyonkarahisar,a101,a101-5086,Kadınana Afyonkarahisar,426
+3,Afyonkarahisar,bim,bim-8058,Güney Tekkanat  Afyon,438
+3,Afyonkarahisar,bim,bim-C383,Dervişpaşa  Afyon,471
+3,Afyonkarahisar,tarim_kredi,tarim_kredi-7385,Afyon Merkez Dervişpaşa,524
+3,Afyonkarahisar,migros,migros-5280,Mjet Bilgi Cad Afyonkarahisar,630
+3,Afyonkarahisar,migros,migros-3279,Yeşilyol Afyon M Migros,635
+3,Afyonkarahisar,carrefour,carrefour-3305,Afyon Park Avm Süper,1532
+4,Ağrı,migros,migros-3601,Ağrı Mm Migros,50
+4,Ağrı,bim,bim-R638,Anıt  Ağrı,180
+4,Ağrı,sok,sok-6590,Ağrı Terziler Caddesi,255
+4,Ağrı,bim,bim-R499,Müftülük  Ağrı,302
+4,Ağrı,migros,migros-10212,Merkez Ağrı M Migros,311
+4,Ağrı,sok,sok-6303,Ağrı Yavuz Mahallesı,394
+4,Ağrı,a101,a101-E109,Topkapı Merkez Ağrı,404
+4,Ağrı,a101,a101-L219,Mervani Merkez Ağrı,407
+4,Ağrı,tarim_kredi,tarim_kredi-6928,Ağrı Merkez Alpaslan,442
+4,Ağrı,tarim_kredi,tarim_kredi-5939,Ağrı Merkez Hürriyet,591
+5,Amasya,a101,a101-7568,Mahmut Paşa Merkez Amasya,374
+5,Amasya,bim,bim-U143,Fethiye  Amasya,402
+5,Amasya,a101,a101-6543,Yüzevler Merkez Amasya,499
+5,Amasya,bim,bim-B300,Yüzevleramasya,518
+5,Amasya,migros,migros-2583,Amasya Mm Mıgros,1007
+5,Amasya,sok,sok-8926,Amasya Beyazıt Paşa,1077
+5,Amasya,tarim_kredi,tarim_kredi-5279,Amasya Şamlar Market,1160
+5,Amasya,sok,sok-1001,Amasya Karacaoğlan,1329
+5,Amasya,migros,migros-6199,Amasya Güzelyalı Mm Migros,1989
+5,Amasya,tarim_kredi,tarim_kredi-5214,Amasya Merkez Market,2039
+6,Ankara,migros,migros-9293,Karanfil Sk Kızılay Ankara M,89
+6,Ankara,sok,sok-5869,Kızılay Selanik,227
+6,Ankara,sok,sok-10653,Çankaya Izmir Cadde,254
+6,Ankara,tarim_kredi,tarim_kredi-5003,Ankara Kızılay Market,281
+6,Ankara,bim,bim-U645,Izmir Caddesi Miniçankaya,289
+6,Ankara,bim,bim-U639,Mithat Paşaçankaya,356
+6,Ankara,tarim_kredi,tarim_kredi-5008,Ankara Mithatpaşa Market,360
+6,Ankara,a101,a101-B694,Yeni Kızılay Çankaya Ankara,376
+6,Ankara,a101,a101-B221,Sakarya Caddesi Çankaya Ankara,379
+6,Ankara,migros,migros-8786,Mjet Meşrutiyet Cd Ankara,389
+6,Ankara,carrefour,carrefour-3593,Ankara Tunalı Hılmı Cad Süper,1517
+6,Ankara,carrefour,carrefour-5427,Ankara Çankaya Esat Cad,1930
+7,Antalya,a101,a101-J846,Büyükşehir Muratpaşa Antalya,173
+7,Antalya,a101,a101-L014,Yusuf Öztürk Camii Muratpaşa Antalya,209
+7,Antalya,sok,sok-6203,Antalya Kızılırmak Mağaz,241
+7,Antalya,sok,sok-5500,Muratpaşa Mevlana,278
+7,Antalya,migros,migros-6318,Muratpaşa Mevlana Antalya Mmm,496
+7,Antalya,bim,bim-T379,Gültekinmuratpaşaantalya,552
+7,Antalya,tarim_kredi,tarim_kredi-6540,Antalya Muratpaşa Etiler,568
+7,Antalya,bim,bim-K699,Tahılpazarı  Antalya,671
+7,Antalya,tarim_kredi,tarim_kredi-5881,Antalya Muratpaşa Karacaoğlan,855
+7,Antalya,carrefour,carrefour-3286,Antalya Etıler Süper,929
+7,Antalya,migros,migros-9333,Doğu Garajı Tic Merkezi Ant M,941
+7,Antalya,carrefour,carrefour-5477,Antalya Sgk Çarşamba,1555
+8,Artvin,bim,bim-8912,Kafkasörartvin,164
+8,Artvin,sok,sok-2996,Artvin Merkez,213
+8,Artvin,sok,sok-7849,Artvin Milli Eğitim,217
+8,Artvin,bim,bim-8910,Emniyet  Artvin,309
+8,Artvin,tarim_kredi,tarim_kredi-6707,Artvin Merkez 19 Mayıs,309
+8,Artvin,migros,migros-5228,Artrium Avm Artvin Mm Migros,328
+8,Artvin,migros,migros-9048,Artvin M Migros,395
+8,Artvin,a101,a101-9249,Kavaklı Merkez Artvi,502
+8,Artvin,a101,a101-0010,Orta Mahalle Merkez Artvin,508
+8,Artvin,tarim_kredi,tarim_kredi-6138,Artvin Merkez,1210
+9,Aydın,bim,bim-G389,Hasanefendi Mah  Efeler  Aydın,494
+9,Aydın,sok,sok-10690,Aydın Mesudiye,521
+9,Aydın,sok,sok-13478,Aydın Batı Bulvarı,719
+9,Aydın,a101,a101-3692,Hasan Efendi Efeler Aydın,750
+9,Aydın,migros,migros-5579,Mjet Batı Gazi Blv Aydın,779
+9,Aydın,a101,a101-C409,Köprübaşı Efeler Aydın,857
+9,Aydın,bim,bim-3238,Egemenlik  Aydın,876
+9,Aydın,migros,migros-5520,5m Aydın Kipa Avm,946
+9,Aydın,tarim_kredi,tarim_kredi-5207,Aydın Batı Gazi Market,1084
+9,Aydın,tarim_kredi,tarim_kredi-5216,Aydın Yedi Eylül Market,1916
+9,Aydın,carrefour,carrefour-3499,Aydın Mımar Sınan Süper,2635
+10,Balıkesir,sok,sok-7418,Balıkesir Hisariçi,16
+10,Balıkesir,bim,bim-3813,Hisariçi  Balıkesir,229
+10,Balıkesir,a101,a101-I093,Elif Sare Karesi Balıkesir,260
+10,Balıkesir,sok,sok-9795,Balıkesir Saat Kulesi,365
+10,Balıkesir,bim,bim-3822,Garajlar  Balıkesir,453
+10,Balıkesir,a101,a101-F862,Akıncılar Karesi Balıkesir,492
+10,Balıkesir,carrefour,carrefour-3726,Balıkesır Tıcaret Merkezı,494
+10,Balıkesir,migros,migros-9862,Eskiterminal Balıkesir M,534
+10,Balıkesir,tarim_kredi,tarim_kredi-5102,Balıkesir Karesi Market,641
+10,Balıkesir,tarim_kredi,tarim_kredi-5256,Balıkesir Karesi Okul Caddesi,875
+10,Balıkesir,migros,migros-7270,Mjet Nef Altıeylül Balıkesir,1519
+11,Bilecik,migros,migros-3785,Mjet Bilecik Terminal,30
+11,Bilecik,bim,bim-R455,Dedeoğlubilecik,72
+11,Bilecik,sok,sok-13196,Bilecik Gazipaşa,74
+11,Bilecik,a101,a101-3464,Gazipaşa Bilecik,90
+11,Bilecik,sok,sok-11638,Bilecik Şey Edebali,134
+11,Bilecik,a101,a101-1343,Tevfik Bey Bilecik,141
+11,Bilecik,tarim_kredi,tarim_kredi-5048,Bilecik Merkez Market,204
+11,Bilecik,migros,migros-8241,Merkez Bilecik Mm,212
+11,Bilecik,bim,bim-R368,Tevfikbeymerkezbilecik,226
+11,Bilecik,hakmar,hakmar-5887,Balahatunbilecik,295
+11,Bilecik,hakmar,hakmar-5780,Ismetpaşabilecik,341
+11,Bilecik,tarim_kredi,tarim_kredi-5568,Bilecik Merkez Stadyum,979
+12,Bingöl,a101,a101-D333,Yenişehir Merkez Bingöl,76
+12,Bingöl,bim,bim-Q751,Müftülük  Merkez  Bingöl,165
+12,Bingöl,a101,a101-G807,Gültepe Merkez Bingöl,192
+12,Bingöl,migros,migros-7811,Mılıamall Avm Bingöl M Migros,236
+12,Bingöl,sok,sok-10668,Bingöl Furkan,254
+12,Bingöl,sok,sok-8617,Bingöl Beşyol,306
+12,Bingöl,bim,bim-Q766,Ulucami  Merkez  Bingöl,325
+12,Bingöl,tarim_kredi,tarim_kredi-5659,Bingöl Merkez Yavuz Selim,334
+12,Bingöl,migros,migros-9563,Piesta Park Avm Bingöl M,364
+12,Bingöl,tarim_kredi,tarim_kredi-6907,Bingöl Merkez Park,1076
+13,Bitlis,sok,sok-173,Bitlis Çarşı,367
+13,Bitlis,bim,bim-H576,Beşminare  Bitlis,386
+13,Bitlis,a101,a101-C440,Kurubulak Merkez Bitlis,477
+13,Bitlis,a101,a101-0890,Gökmeydan Merkez Bitlis,725
+13,Bitlis,sok,sok-11671,Bitlis Kale,1004
+13,Bitlis,bim,bim-8959,Hüsrevpaşa  Bitlis,2855
+13,Bitlis,migros,migros-6942,Bitlis M Migros,2900
+13,Bitlis,migros,migros-10201,Bitlis Hastane Yolu M Migros,5621
+13,Bitlis,tarim_kredi,tarim_kredi-6166,Bitlis Merkez Başhan,7568
+14,Bolu,bim,bim-6033,Gölyüzübolu,215
+14,Bolu,sok,sok-9464,Bolu Pazaryeri,273
+14,Bolu,a101,a101-H022,Sümbül Merkez Bolu,281
+14,Bolu,a101,a101-7113,Gölyüzü Merkez Bolu,283
+14,Bolu,tarim_kredi,tarim_kredi-5015,Bolu Market,380
+14,Bolu,sok,sok-689,Bolu Gölyüzü,435
+14,Bolu,migros,migros-9657,Hastane Bolu M Migros,487
+14,Bolu,bim,bim-C194,Orman Parkbolu,622
+14,Bolu,tarim_kredi,tarim_kredi-6731,Bolu Merkez Karamanlı,648
+14,Bolu,migros,migros-7856,Belediye Meydan Bolu Mm Migros,712
+14,Bolu,carrefour,carrefour-3250,Bolu Merkez Süper,1891
+14,Bolu,carrefour,carrefour-3544,Bolu Borazanlar Süper,2055
+15,Burdur,sok,sok-12425,Burdur Köprübaşı,101
+15,Burdur,migros,migros-4580,Köprübaşı Burdur M Migros,107
+15,Burdur,a101,a101-3056,Köprübaşı Burdur,107
+15,Burdur,sok,sok-5669,Burdur Acil Yolu,204
+15,Burdur,bim,bim-L793,Hastane Burdur,226
+15,Burdur,a101,a101-L114,Yalım Merkez Burdur,292
+15,Burdur,bim,bim-L795,Konak Burdur  Burdur,587
+15,Burdur,tarim_kredi,tarim_kredi-6462,Burdur Merkez Meydan,862
+15,Burdur,migros,migros-2326,Burdur Mm Mıgros,876
+15,Burdur,tarim_kredi,tarim_kredi-5591,Burdur Merkez,924
+16,Bursa,a101,a101-G578,Fomara Osmangazi Bursa,91
+16,Bursa,sok,sok-5385,Bursa Çatalfırın Mgz,109
+16,Bursa,bim,bim-C253,Fomarabursa,141
+16,Bursa,migros,migros-766,Zafer Plaza Bursa Mm Migros,158
+16,Bursa,sok,sok-465,Bursa Doğanbey Toki,187
+16,Bursa,a101,a101-9268,Doğanbey Mah Osmanga,214
+16,Bursa,bim,bim-C256,Tophane Bursa,393
+16,Bursa,migros,migros-9038,Mjet Celal Bayar Caddesi Bursa,565
+16,Bursa,carrefour,carrefour-3006,Bursa Heykel Süper,715
+16,Bursa,carrefour,carrefour-3055,Bursa Kent Meydanı Süper,877
+16,Bursa,tarim_kredi,tarim_kredi-5304,Bursa Yıldırım Market,2414
+16,Bursa,tarim_kredi,tarim_kredi-7576,Bursa Yıldırım Teleferik,2433
+17,Çanakkale,sok,sok-12226,Çanakkale Fakülte,20
+17,Çanakkale,bim,bim-U362,Kampüs  Çanakkale,94
+17,Çanakkale,a101,a101-9667,Velibey Sokak Merkez Çanakkale,96
+17,Çanakkale,sok,sok-9273,Çanakkale Cevat Paşa,194
+17,Çanakkale,a101,a101-D093,Kaya Sokak Merkez Çanakkale,254
+17,Çanakkale,migros,migros-6370,Inönü Caddesi Çanakkale M,450
+17,Çanakkale,bim,bim-V374,Piri Reis  Çanakkale,458
+17,Çanakkale,carrefour,carrefour-3071,Çanakkale Esenler Süper,993
+17,Çanakkale,migros,migros-6425,Ahmet Piriştina Çanakkale M,1498
+17,Çanakkale,tarim_kredi,tarim_kredi-5247,Çanakkale Esenler Market,1508
+17,Çanakkale,tarim_kredi,tarim_kredi-6019,Çanakkale Merkez Havaalanı Yolu,1758
+18,Çankırı,tarim_kredi,tarim_kredi-5408,Çankırı Merkez Hacı Emir,231
+18,Çankırı,a101,a101-F438,Dilara Merkez Çankırı,261
+18,Çankırı,bim,bim-U226,Demiryolu  Çankırı,308
+18,Çankırı,a101,a101-K471,Kent Meydanı Merkez Çankırı,324
+18,Çankırı,bim,bim-U228,Kastamonu Yolu  Çankırı,463
+18,Çankırı,sok,sok-3064,Çankırı Pazaryeri,555
+18,Çankırı,sok,sok-2403,Çankırı Yunus Emre,691
+18,Çankırı,tarim_kredi,tarim_kredi-5125,Çankırı Merkez Market,963
+18,Çankırı,migros,migros-3044,Çankırı Mm Mıgros,1065
+18,Çankırı,migros,migros-8091,Mjet Beşkavaklar Cd Çankırı,1605
+19,Çorum,a101,a101-E424,Karakeçili Merkez Çorum,65
+19,Çorum,bim,bim-4413,Yeniyol  Çorum,137
+19,Çorum,a101,a101-0104,Gazi Merkez Çorum,156
+19,Çorum,bim,bim-4427,Albayrak  Çorum,409
+19,Çorum,tarim_kredi,tarim_kredi-6154,Çorum Merkez Ilıca,543
+19,Çorum,sok,sok-9184,Çorum Ilıca,546
+19,Çorum,sok,sok-7716,Çorum Üçdutlar,571
+19,Çorum,tarim_kredi,tarim_kredi-5333,Çorum Merkez Adliye,744
+19,Çorum,migros,migros-6244,Mjet Bahabey Çorum,834
+19,Çorum,migros,migros-5174,Ahl Park Avm Çorum Mmm Migros,976
+19,Çorum,carrefour,carrefour-3044,Çorum Süper,1627
+20,Denizli,a101,a101-9122,Gürcan  Pamukkale De,26
+20,Denizli,sok,sok-10694,Denizli Horoz Meydanı,65
+20,Denizli,bim,bim-P516,15 Mayıs Mahpamukkaledenizli,106
+20,Denizli,sok,sok-11291,Denizli 15 Mayıs Ds,173
+20,Denizli,a101,a101-G391,Çınar Pamukkale Denizli,258
+20,Denizli,bim,bim-L042,Saltak Caddesimerkezefendidenizli,357
+20,Denizli,tarim_kredi,tarim_kredi-5664,Denizli Pamukkale,872
+20,Denizli,tarim_kredi,tarim_kredi-5238,Denizli Istiklal Market,1000
+20,Denizli,migros,migros-5544,5m Horizon Garden Avm Denizli,1523
+20,Denizli,migros,migros-7707,Karaman Mh Akkonak Denizli M,1650
+20,Denizli,carrefour,carrefour-3285,Denızlı Servergazı Süper,3826
+20,Denizli,carrefour,carrefour-3500,Denızlı Acıpayam Blv Süper,5400
+21,Diyarbakır,bim,bim-6542,Inönü  Sur  Diyarbakır,292
+21,Diyarbakır,a101,a101-0117,Sur Sur Diyarbakır,315
+21,Diyarbakır,a101,a101-B474,Dağkapı Meydanı Yenişehir Diyarbakır,325
+21,Diyarbakır,sok,sok-9503,Diyarbakır Inönü Caddesi,349
+21,Diyarbakır,bim,bim-C094,Moda  Yenişehir  Diyarbakır,398
+21,Diyarbakır,tarim_kredi,tarim_kredi-5937,Diyarbakır Yenişehir Dağkapı,410
+21,Diyarbakır,sok,sok-1278,Diyarbakır Balıkçılarbaşı,417
+21,Diyarbakır,migros,migros-2735,Diyarbakır Mm Mıgros,763
+21,Diyarbakır,migros,migros-4228,Mjet Diyarbakır Ofis,895
+21,Diyarbakır,tarim_kredi,tarim_kredi-6013,Diyarbakır Yenişehir,974
+22,Edirne,bim,bim-A345,Kıyık  Edirne,560
+22,Edirne,sok,sok-1105,Edirne Tophane,561
+22,Edirne,a101,a101-B888,Karabulut Merkez Edirne,588
+22,Edirne,sok,sok-10635,Edirne Nişancıpaşa,625
+22,Edirne,bim,bim-A382,Nişancıpaşa  Edirne,634
+22,Edirne,migros,migros-8920,Selimiye Edirne Mm Migros,681
+22,Edirne,a101,a101-6330,Selimiye Merkez Edirne,698
+22,Edirne,tarim_kredi,tarim_kredi-5324,Edirne Merkez Barutluk,849
+22,Edirne,tarim_kredi,tarim_kredi-5361,Edirne Merkez Abdurrahman,1218
+22,Edirne,migros,migros-5653,Ayşekadın Edirne M Migros,1226
+23,Elazığ,sok,sok-8533,Elazığ Şehitler Caddesi,170
+23,Elazığ,bim,bim-8595,Rızaiye  Elazığ,204
+23,Elazığ,tarim_kredi,tarim_kredi-6884,Elazığ Merkez Rizaiye,228
+23,Elazığ,a101,a101-4466,Yıldız Bağları Elazığ,323
+23,Elazığ,sok,sok-1508,Elazığ Yunus Emre,329
+23,Elazığ,bim,bim-8582,Elazığ  Elazığ,355
+23,Elazığ,a101,a101-C030,Ertuğrul Merkez Elazığ,377
+23,Elazığ,migros,migros-3798,Polathan Elazığ M Migros,622
+23,Elazığ,migros,migros-9493,Izzet Paşa Elazığ M Migros,663
+23,Elazığ,tarim_kredi,tarim_kredi-6912,Elazığ Merkez Orakçıoğlu,1221
+24,Erzincan,sok,sok-1632,Erzincan Kırklar Cad,74
+24,Erzincan,bim,bim-O105,Barbaros  Erzincan,84
+24,Erzincan,a101,a101-J189,Barbaros Merkez Erzincan,230
+24,Erzincan,a101,a101-D920,Kırklar Merkez Erzincan,287
+24,Erzincan,sok,sok-9495,Zübeyde Hanım Caddesi,323
+24,Erzincan,migros,migros-7688,Barbaros Erzincan M Migros,347
+24,Erzincan,bim,bim-H253,Arslanlı  Erzincan,370
+24,Erzincan,tarim_kredi,tarim_kredi-5616,Erzincan Merkez Cumhuriyet,825
+24,Erzincan,migros,migros-8902,Meydan 24 Avm Erzincan M,896
+24,Erzincan,tarim_kredi,tarim_kredi-7255,Erzincan Merkez Inönü,973
+25,Erzurum,a101,a101-L330,Fil Geçti Yakutiye Erzurum,98
+25,Erzurum,migros,migros-4200,Serracity Avm Erzurum M Migros,218
+25,Erzurum,a101,a101-D811,Muratpaşa Yakutiye Erzurum,227
+25,Erzurum,bim,bim-8015,Erzincankapı  Erzurum,261
+25,Erzurum,bim,bim-H169,Muratpaşa  Erzurum,309
+25,Erzurum,migros,migros-8813,Sigorta Yakutiye Erzurum M,328
+25,Erzurum,sok,sok-1271,Erzurum Saray Bosna,366
+25,Erzurum,sok,sok-5310,Erzurum Mumcu,530
+25,Erzurum,tarim_kredi,tarim_kredi-6489,Erzurum Yakutiye Çırçır Dere,685
+25,Erzurum,tarim_kredi,tarim_kredi-6099,Erzurum Yakutiye Yoncalık,785
+26,Eskişehir,bim,bim-R853,Cumhuriye  Eskişehirmını,93
+26,Eskişehir,bim,bim-5728,Ferahiyetepebaşıeskişehir,140
+26,Eskişehir,sok,sok-6524,Eskişehir Sakarya Caddesi,234
+26,Eskişehir,sok,sok-2604,Eskişehir Atalar,284
+26,Eskişehir,a101,a101-H117,Cumhuriye Tepebaşı Eskişehir,326
+26,Eskişehir,migros,migros-5098,Mjet Yakup Satar Cad Eskişehir,361
+26,Eskişehir,migros,migros-3280,2 Eylül Eskişehir Mm Migros,376
+26,Eskişehir,tarim_kredi,tarim_kredi-5013,Eskişehir Asarcıklı,409
+26,Eskişehir,a101,a101-H526,Işıklar Tepebaşı Eskişehir,442
+26,Eskişehir,carrefour,carrefour-3239,Eskışehır Muttalıp Süper,552
+26,Eskişehir,tarim_kredi,tarim_kredi-5089,Eskişehir Ikieylül Market,629
+26,Eskişehir,carrefour,carrefour-3236,Eskışehır Yedıler Süper,1070
+27,Gaziantep,migros,migros-4103,Gaziantep Forum Mmm Migros,475
+27,Gaziantep,bim,bim-D306,Eski Adliyeşahinbeygaziantep,483
+27,Gaziantep,a101,a101-F651,Yeşil Su Şahinbey Gaziantep,540
+27,Gaziantep,a101,a101-0496,Çukur Şahinbey Gaziantep,582
+27,Gaziantep,migros,migros-5146,Mjet Bey Mahallesi Gaziantep,872
+27,Gaziantep,bim,bim-L716,Boyacı  Şahinbey  Gaziantep,887
+27,Gaziantep,sok,sok-1370,Gaziantep Incilipınar,1111
+27,Gaziantep,sok,sok-9944,Gaziantep Değirmiçem,1274
+27,Gaziantep,tarim_kredi,tarim_kredi-3001,Gaziantep Gross Market,2431
+27,Gaziantep,tarim_kredi,tarim_kredi-6744,Gaziantep Şahinbey Gümüştekin,2432
+28,Giresun,bim,bim-G078,Laçin Sok  Giresun,240
+28,Giresun,sok,sok-8175,Giresun Nizamiye,248
+28,Giresun,a101,a101-F717,Osmaniye Merkez Giresun,261
+28,Giresun,sok,sok-2138,Giresun Merkez,301
+28,Giresun,a101,a101-8721,Hacı Miktat Mahallesi Merkez Giresun,349
+28,Giresun,tarim_kredi,tarim_kredi-6793,Giresun Merkez Orhan Yılmaz,360
+28,Giresun,migros,migros-8048,Mjet Debboy Giresun,377
+28,Giresun,bim,bim-L354,Hacı Miktat  Giresun,470
+28,Giresun,migros,migros-2483,Giresun Gcity Mm Mıgros,502
+28,Giresun,tarim_kredi,tarim_kredi-5152,Giresun Yeniyol Market,530
+28,Giresun,carrefour,carrefour-3046,Gıresun Sabah Süper,1634
+28,Giresun,carrefour,carrefour-3633,Gıresun Teyyaredüzü Süper,5027
+29,Gümüşhane,a101,a101-D237,Yeni Kemaliye Merkez Gümüşhane,201
+29,Gümüşhane,sok,sok-11066,Gümüşhane Karaer,209
+29,Gümüşhane,sok,sok-3156,Gumushane Cevreyolu,223
+29,Gümüşhane,a101,a101-4971,Karaer Mah Gümüşhane,248
+29,Gümüşhane,bim,bim-2236,Maviçarşı  Gümüşhane,277
+29,Gümüşhane,bim,bim-J874,Gümüşevler  Gümüşhane,293
+29,Gümüşhane,tarim_kredi,tarim_kredi-6091,Gümüşhane Belediye Park,304
+29,Gümüşhane,migros,migros-8166,Mjet Karşıyaka Gümüşhane,325
+29,Gümüşhane,tarim_kredi,tarim_kredi-6763,Gümüşhane Merkez Cumhuriyet,560
+29,Gümüşhane,migros,migros-7738,Harşit Gümüşhane M Migros,1635
+30,Hakkari,sok,sok-12579,Hakkari Sümbül,333
+30,Hakkari,bim,bim-D235,Hükümetkonağı  Hakkari,334
+30,Hakkari,sok,sok-10435,Hakkari Pasaj,337
+30,Hakkari,a101,a101-9483,Altay Cad Merkez Hakkari,340
+30,Hakkari,migros,migros-9118,Merkez Hakkari Mm Migros,380
+30,Hakkari,a101,a101-0355,Gençlik Cad Merkez Hakkari,400
+30,Hakkari,bim,bim-C671,Dağgöl  Hakkari,445
+30,Hakkari,tarim_kredi,tarim_kredi-6467,Hakkari Merkez,477
+30,Hakkari,migros,migros-8494,Sümbül Mh Hakkari M Migros,1219
+31,Hatay,migros,migros-10017,Kışla Saray Mh Hatay M Migros,642
+31,Hatay,bim,bim-Y745,Özdemir  Defne  Hatay,808
+31,Hatay,a101,a101-G655,Sümerler Defne Hatay,1160
+31,Hatay,bim,bim-R044,Müze  Antakya  Hatay,1172
+31,Hatay,a101,a101-L253,Ay Sokak Defne Hatay,1223
+31,Hatay,sok,sok-13523,Ayşe Fitnat Hanım Cad,1342
+31,Hatay,migros,migros-9354,Alper Karakoyun Defne Hatay M,1356
+31,Hatay,sok,sok-14210,Defne Turunçlu 5cad,1854
+31,Hatay,tarim_kredi,tarim_kredi-7655,Hatay Defne Orhanlı Toki,6589
+31,Hatay,tarim_kredi,tarim_kredi-7652,Hatay Dikmece Toki,8343
+32,Isparta,a101,a101-5029,Valilik Merkez Isparta,227
+32,Isparta,sok,sok-12413,Isparta Halk Eğitim,274
+32,Isparta,bim,bim-P709,Mimar Sinan  Isparta,277
+32,Isparta,a101,a101-5981,Pirimehmet Merkez Isparta,382
+32,Isparta,bim,bim-L760,Gazi Kemal  Isparta,397
+32,Isparta,sok,sok-7734,Isparta Iskender,412
+32,Isparta,migros,migros-7120,Meydan Avm Isparta Mm Migros,550
+32,Isparta,tarim_kredi,tarim_kredi-6214,Isparta Merkez Kurtuluş,556
+32,Isparta,migros,migros-8713,Mjet 115 Cadde Isparta,678
+32,Isparta,tarim_kredi,tarim_kredi-7375,Isparta Merkez Divan,693
+33,Mersin,bim,bim-T912,Eski Otogarakdenizmersin,29
+33,Mersin,a101,a101-2536,Siteler Akdeniz Mersin,224
+33,Mersin,bim,bim-R716,160 Caddeakdenizmersin,316
+33,Mersin,sok,sok-12424,Mersin 160 Cadde,509
+33,Mersin,sok,sok-2032,Mersin Yenimahalle,741
+33,Mersin,a101,a101-K664,Toros Devlet Hastanesi Akdeniz Mersin,910
+33,Mersin,tarim_kredi,tarim_kredi-5852,Mersin Akdeniz Esirgeme,1114
+33,Mersin,tarim_kredi,tarim_kredi-6874,Mersin Toroslar Sağlık,1562
+33,Mersin,migros,migros-3025,Uray Mersin M Migros,1727
+33,Mersin,migros,migros-570,Mersin Çarşı M Migros,1876
+33,Mersin,carrefour,carrefour-3112,Mersın Otogar Süper,2098
+33,Mersin,carrefour,carrefour-3338,Mersın Turgutreıs Süper,2933
+34,İstanbul,sok,sok-7101,Cemberlıtas,489
+34,İstanbul,migros,migros-4453,Mjet Cağaloğlu Istanbul,502
+34,İstanbul,sok,sok-7114,Sirkeci,636
+34,İstanbul,a101,a101-9300,Kadırga Fatih Istanbul,722
+34,İstanbul,migros,migros-4767,Mjet Beyazıt Mithatpaşa,1189
+34,İstanbul,bim,bim-J251,Mercanfatih,1225
+34,İstanbul,a101,a101-D127,Saraç Ishak Fatih Istanbul,1377
+34,İstanbul,carrefour,carrefour-5027,Istanbul Karaköy Mını,1767
+34,İstanbul,bim,bim-J250,Ömerefendifatih,2294
+34,İstanbul,tarim_kredi,tarim_kredi-7631,Istanbul Fatih Cerrahpaşa,2486
+34,İstanbul,carrefour,carrefour-5329,Istanbul Taksım Asmalı Mescıt,2489
+34,İstanbul,tarim_kredi,tarim_kredi-7335,Istanbul Fatih Yavuz Sultan Selim,2548
+34,İstanbul,hakmar,hakmar-5521,Ahmediye  Üsküdar,3419
+34,İstanbul,hakmar,hakmar-5602,Selimpaşa  Üsküdar,3673
+35,İzmir,a101,a101-7957,Elektronikçiler Basmahane Konak Izmir,196
+35,İzmir,carrefour,carrefour-5415,Izmır Konak Fevzıpaşa Mını Dük,216
+35,İzmir,sok,sok-6097,Izmir Çankaya Fevzi Çakma,226
+35,İzmir,bim,bim-D455,Basmane  Konak,240
+35,İzmir,sok,sok-7548,Baltınpark,257
+35,İzmir,migros,migros-4791,Mjet Basmane,278
+35,İzmir,bim,bim-D465,Agora  Konak,580
+35,İzmir,a101,a101-G288,Ibni Sina Okulu Konak Izmir,671
+35,İzmir,migros,migros-5717,Fuar Izmir M Migros,746
+35,İzmir,carrefour,carrefour-5345,Izmır Konak Halıt Zıya Mını,800
+35,İzmir,tarim_kredi,tarim_kredi-5226,Izmir Şirinyer Market,2750
+35,İzmir,tarim_kredi,tarim_kredi-7698,Izmir Konak Toprak Altay,2937
+36,Kars,a101,a101-H732,Hakim Bey Merkez Kars,190
+36,Kars,sok,sok-1121,Kars Bülbül Mahallesi,196
+36,Kars,sok,sok-2626,Kars Ortakapı,234
+36,Kars,bim,bim-H177,Valilik  Kars,235
+36,Kars,tarim_kredi,tarim_kredi-5920,Kars Merkez Cumhuriyet,281
+36,Kars,bim,bim-H705,Trenyolu  Kars,318
+36,Kars,migros,migros-1782,Ortakapı Kars Mm Migros,391
+36,Kars,a101,a101-0470,Turgut Reis Merkez Kars,416
+36,Kars,migros,migros-4215,Mjet Kars,601
+36,Kars,tarim_kredi,tarim_kredi-7081,Kars Merkez Bahri Dağdaş,606
+37,Kastamonu,sok,sok-9521,Kastamonu Inönü Mahallesi,145
+37,Kastamonu,bim,bim-K495,Park Lifekastamonu,176
+37,Kastamonu,sok,sok-9279,Kastamonu Mehmet Akif Ers,202
+37,Kastamonu,a101,a101-B667,Arnavutoğlu Merkez Kastamonu,216
+37,Kastamonu,a101,a101-D704,Yalçın Merkez Kastamonu,253
+37,Kastamonu,bim,bim-K510,Dereboyukastamonu,352
+37,Kastamonu,migros,migros-1770,Kastamonu Mm Migros,684
+37,Kastamonu,migros,migros-7097,Salı Pazarı Kastamonu Mm,777
+37,Kastamonu,tarim_kredi,tarim_kredi-6582,Kastamonu Topçuoğlu,1057
+37,Kastamonu,tarim_kredi,tarim_kredi-5412,Kastamonu Merkez Rauf Denktaş,1262
+38,Kayseri,migros,migros-9857,Adliye Kayseri M Migros,366
+38,Kayseri,a101,a101-B925,Şafak Sk Kocasinan Kayseri,381
+38,Kayseri,bim,bim-V029,Sumer,400
+38,Kayseri,a101,a101-2402,Hastaneler Kocasinan Kayseri,449
+38,Kayseri,bim,bim-V010,Gevher Nesibe  Kayseri,497
+38,Kayseri,sok,sok-3988,Kayseri Emek,577
+38,Kayseri,sok,sok-8553,Kayseri Eski Sanayi,739
+38,Kayseri,tarim_kredi,tarim_kredi-5528,Kayseri Kocasinan Sahabiye,1065
+38,Kayseri,migros,migros-9040,Barbaros Mah Kayseri M,1082
+38,Kayseri,tarim_kredi,tarim_kredi-5511,Kayseri Kocasinan Ahmet Paşa,1238
+39,Kırklareli,a101,a101-2700,Istiklal Kırklareli,204
+39,Kırklareli,migros,migros-3708,Mjet Kırklareli Hastane,221
+39,Kırklareli,a101,a101-3635,Sungurbey Kırklareli,243
+39,Kırklareli,tarim_kredi,tarim_kredi-5327,Kırklareli Merkez Istiklal,280
+39,Kırklareli,bim,bim-A334,Hastane  Kırklareli,304
+39,Kırklareli,bim,bim-A354,Karakaş  Kırklareli,361
+39,Kırklareli,sok,sok-6798,Kırklareli Şerefli,375
+39,Kırklareli,migros,migros-5654,Kırklareli Postane M Migros,427
+39,Kırklareli,tarim_kredi,tarim_kredi-5330,Kırklareli Merkez Karakaş,465
+39,Kırklareli,sok,sok-8643,Kırklareli Borsa,506
+40,Kırşehir,a101,a101-8299,Süleyman Türkmani,263
+40,Kırşehir,a101,a101-E399,Yesevi Merkez Kırşehir,424
+40,Kırşehir,bim,bim-V155,Melikgazi  Kırşehir,448
+40,Kırşehir,sok,sok-572,Kırşehir Basın Anıtı,450
+40,Kırşehir,sok,sok-364,Kırşehir Cacabey,507
+40,Kırşehir,tarim_kredi,tarim_kredi-7006,Kırşehir Merkez Ahmet Yesevi,536
+40,Kırşehir,tarim_kredi,tarim_kredi-5733,Kırşehir Merkez Kalkandı,585
+40,Kırşehir,bim,bim-V152,Gazipark  Kırşehir,657
+40,Kırşehir,migros,migros-4309,Kırşehir Mm Migros,1164
+40,Kırşehir,migros,migros-8067,Ahi Güven Kırşehir M Migros,1262
+41,Kocaeli,migros,migros-3252,Dolphin Avm Izmit M Migros,158
+41,Kocaeli,bim,bim-K378,Milli Irade  Izmit  Kocaeli,159
+41,Kocaeli,a101,a101-D717,Halit Molla Sokak Izmit Kocaeli,234
+41,Kocaeli,sok,sok-1355,Izmit Güvercin Sokak,354
+41,Kocaeli,bim,bim-L424,Yeni Kadıköy  Izmit  Kocaeliaeli,387
+41,Kocaeli,a101,a101-F441,Gülvatan Izmit Kocaeli,396
+41,Kocaeli,sok,sok-9190,Izmit Cedit Mahallesi,425
+41,Kocaeli,hakmar,hakmar-5425,Karabaş  Izmit,541
+41,Kocaeli,tarim_kredi,tarim_kredi-7680,Kocaeli Izmit Kadıköy,622
+41,Kocaeli,hakmar,hakmar-5377,Malazgirt  Izmit,684
+41,Kocaeli,migros,migros-3888,Izmit Merkez M Migros,1117
+41,Kocaeli,tarim_kredi,tarim_kredi-5258,Kocaeli Yenişehir Market,1635
+41,Kocaeli,carrefour,carrefour-3582,Izmıt Ovacık Süper,2942
+41,Kocaeli,carrefour,carrefour-5045,Izmıt Armada Kent Mını,3004
+42,Konya,sok,sok-13959,Kartepe Nefes,238
+42,Konya,bim,bim-K034,Şems  Konya,469
+42,Konya,bim,bim-V243,Zindankale  Selçuklu Konya,496
+42,Konya,a101,a101-J702,Zindankale Selçuklu Konya,507
+42,Konya,sok,sok-13925,Çekmeköy Karahan,512
+42,Konya,a101,a101-D798,Ulaş Baba Selçuklu Konya,517
+42,Konya,migros,migros-8282,Mjet Konya Kerkük Caddesi,1269
+42,Konya,tarim_kredi,tarim_kredi-5775,Konya Karatay Kahraman,1378
+42,Konya,tarim_kredi,tarim_kredi-5041,Konya Çaybaşı Market,1499
+42,Konya,migros,migros-8056,Enntepe Avm Konya Mm Migros,1549
+42,Konya,carrefour,carrefour-3558,Konya Kent Plaza Süper,3562
+43,Kütahya,tarim_kredi,tarim_kredi-5012,Kütahya Merkez Market,242
+43,Kütahya,a101,a101-5071,Sağlık Kütahya,262
+43,Kütahya,bim,bim-K850,Merkez  Kütahya,372
+43,Kütahya,sok,sok-8351,Kütahya Devlet Hatun,374
+43,Kütahya,a101,a101-0720,Ali Paşa Merkez Kütahya,412
+43,Kütahya,bim,bim-J401,Ali Paşa  Merkez  Kütahya,479
+43,Kütahya,sok,sok-13374,Kütahya Müftülük,510
+43,Kütahya,migros,migros-2601,Kütahya Mm Migros,557
+43,Kütahya,carrefour,carrefour-3696,Kütahya Meydan,710
+43,Kütahya,tarim_kredi,tarim_kredi-5023,Kütahya Menderes Market,723
+43,Kütahya,carrefour,carrefour-3695,Kütahya Ege Sıtesı,1169
+43,Kütahya,migros,migros-5558,Sera Avm Kütahya Mmm Migros,2262
+44,Malatya,a101,a101-0973,Bentbaşı Yeşilyurt Malatya,141
+44,Malatya,bim,bim-V876,Çavuşoğlu  Yeşilyurt  Malatya,220
+44,Malatya,bim,bim-V796,Ilyas Mah  Yeşilyurt  Malatya,291
+44,Malatya,tarim_kredi,tarim_kredi-5994,Malatya Cirikpınar,314
+44,Malatya,a101,a101-4465,Ilyas Malatya,319
+44,Malatya,tarim_kredi,tarim_kredi-7413,Malatya Cirikpınar Yeni,345
+44,Malatya,migros,migros-9000,Mjet Turgut Temelli Cd Malatya,543
+44,Malatya,sok,sok-12115,Malatya Sarıcoğlu,806
+44,Malatya,sok,sok-13854,Malatya Ilyas Mah,1111
+44,Malatya,migros,migros-2503,5m Malatya Park,1310
+45,Manisa,sok,sok-1704,Manisa Peker Mah,139
+45,Manisa,sok,sok-5010,Manisa Öğretmenevi,229
+45,Manisa,bim,bim-Y676,Avni Gemicioğluşehzadeler,268
+45,Manisa,bim,bim-W507,Ibrahim Gökçen  Manisa,269
+45,Manisa,a101,a101-3329,1anafartalar Manisa,281
+45,Manisa,a101,a101-1893,Salıpazarı Manisa,295
+45,Manisa,migros,migros-5587,Mjet Manisa Anafartalar,429
+45,Manisa,migros,migros-5585,Mjet Manisa Garaj,461
+45,Manisa,tarim_kredi,tarim_kredi-6053,Manisa Şehzadeler Seyfettinbey,1080
+45,Manisa,tarim_kredi,tarim_kredi-5727,Manisa Şehzadeler Şehitler,1101
+46,Kahramanmaraş,sok,sok-8114,Kahramanmaraş Kümbet,103
+46,Kahramanmaraş,a101,a101-K737,Kümbet Dulkadiroğlu Kahramanmaraş,165
+46,Kahramanmaraş,bim,bim-B922,Divanlı  Kmaraş,417
+46,Kahramanmaraş,a101,a101-K882,Alipaşa Dulkadiroğlu Kahramanmaraş,576
+46,Kahramanmaraş,bim,bim-B923,Fetih  Kmaraş,692
+46,Kahramanmaraş,sok,sok-3984,Kmaraş Yeni Sarayaltı,882
+46,Kahramanmaraş,migros,migros-5785,Piazza Avm Kahramanmaraş Mmm,2146
+46,Kahramanmaraş,tarim_kredi,tarim_kredi-5576,Kahramanmaraş Onikişubat Kadirpaşa,2906
+46,Kahramanmaraş,tarim_kredi,tarim_kredi-6566,Kahramanmaraş Tavşantepe,3285
+46,Kahramanmaraş,migros,migros-8218,Mjet Selçuklu Mh Kmaraş,3571
+47,Mardin,migros,migros-6820,Mardian Mall Mardin Mm,75
+47,Mardin,migros,migros-1916,Mardin Mm Migros,190
+47,Mardin,sok,sok-14258,Mardin Artuklu,244
+47,Mardin,bim,bim-Q046,Aziz Sancar  Artuklu mardin,270
+47,Mardin,a101,a101-F749,Stadyum Artuklu Mardin,284
+47,Mardin,a101,a101-H040,Diyarbakır Kapı Artuklu Mardin,301
+47,Mardin,bim,bim-8978,Yenikent  Artuklu  Mardin,306
+47,Mardin,sok,sok-12224,Mardin Esenler Sokak,316
+47,Mardin,tarim_kredi,tarim_kredi-6293,Mardin Artuklu 13 Mart,391
+47,Mardin,tarim_kredi,tarim_kredi-6511,Mardin Artuklu Ravza,505
+48,Muğla,sok,sok-1783,Muğla,59
+48,Muğla,bim,bim-J605,Yıldırım Beyazıtmenteşemuğla,187
+48,Muğla,a101,a101-B031,Orhaniye Mah Menteşe Muğla,232
+48,Muğla,migros,migros-5670,Hasan Ercan Cd Muğla M Migros,262
+48,Muğla,bim,bim-6804,Bulvarmenteşemuğla,269
+48,Muğla,a101,a101-3700,Şeyh Mh Menteşe Muğla,317
+48,Muğla,sok,sok-1838,Muğla Merkez,400
+48,Muğla,migros,migros-4779,Mjet Pazaryeri Muğla,494
+48,Muğla,tarim_kredi,tarim_kredi-5298,Muğla Menteşe Zübeyde Hanım,583
+48,Muğla,tarim_kredi,tarim_kredi-7257,Muğla Menteşe Üniversite,5021
+48,Muğla,carrefour,carrefour-5255,Muğla Köteklı Mını,5454
+49,Muş,sok,sok-10010,Muş Kooperatif,221
+49,Muş,sok,sok-11104,Muş Saray,228
+49,Muş,bim,bim-V764,Terminal  Muş,242
+49,Muş,bim,bim-V760,Alparslan  Muş,275
+49,Muş,migros,migros-8630,Cumhuriyet Cd Muş M Migros,296
+49,Muş,a101,a101-5171,Saray Muş,363
+49,Muş,a101,a101-C444,Yeni Cumhuriyet Merkez Muş,366
+49,Muş,migros,migros-4610,Beyazsaray Muş Mm Migros,907
+49,Muş,tarim_kredi,tarim_kredi-6557,Muş Merkez Hastane,965
+49,Muş,tarim_kredi,tarim_kredi-6277,Muş Merkez Istasyon,1022
+50,Nevşehir,sok,sok-2400,Nevşehir Toki,4944
+50,Nevşehir,a101,a101-I305,Kanuni Sultan Süleyman Merkez Nevşehir,4976
+50,Nevşehir,bim,bim-V165,Toki  Nevşehir,5127
+50,Nevşehir,sok,sok-9810,Nevşehir Nazar,5169
+50,Nevşehir,a101,a101-F928,Hacıbektaşi  Veli Üniv Merkez Nevşehir,5208
+50,Nevşehir,bim,bim-V207,Fakulte  Nevşehir,5213
+50,Nevşehir,migros,migros-4946,Mjet 2000 Evler Nevşehir,5423
+50,Nevşehir,tarim_kredi,tarim_kredi-5515,Nevşehir Merkez 2000 Evler,5549
+50,Nevşehir,migros,migros-7846,Mjet Cevher Dudayev Nevşehir,6052
+50,Nevşehir,tarim_kredi,tarim_kredi-5701,Nevşehir Merkez Nar,6252
+51,Niğde,a101,a101-C381,Çayır Merkez Niğde,178
+51,Niğde,bim,bim-7634,Kaleönü  Niğde,453
+51,Niğde,sok,sok-2257,Niğde Merkez,493
+51,Niğde,a101,a101-3449,Murat Paşa  Niğde,525
+51,Niğde,migros,migros-8975,Şahinali Niğde M Migros,550
+51,Niğde,tarim_kredi,tarim_kredi-5254,Niğde Merkez Market,584
+51,Niğde,tarim_kredi,tarim_kredi-6362,Niğde Merkez Terminal Yolu,691
+51,Niğde,sok,sok-2800,Niğde Terminal Cadde,710
+51,Niğde,bim,bim-7664,Şirinevler  Niğde,781
+51,Niğde,migros,migros-1150,Niğde M Migros,851
+52,Ordu,bim,bim-G002,Selimiye  Ordu,92
+52,Ordu,a101,a101-H631,Karkaçar Altınordu Ordu,187
+52,Ordu,a101,a101-K680,Taşocak Altınordu Ordu,199
+52,Ordu,sok,sok-11869,Ordu Düz Mahalle,201
+52,Ordu,bim,bim-K231,Fidangör  Altınordu  Ordu,279
+52,Ordu,sok,sok-10682,Ordu Kemerköprü,416
+52,Ordu,carrefour,carrefour-3030,Ordu Süper,1022
+52,Ordu,migros,migros-7795,Bahçelievler Ordu M Migros,1340
+52,Ordu,tarim_kredi,tarim_kredi-6634,Ordu Altınordu Hastane,1865
+52,Ordu,migros,migros-1111,Ordu Mmm Migros,2008
+52,Ordu,tarim_kredi,tarim_kredi-6916,Ordu Altınordu Siteler,2179
+53,Rize,a101,a101-6813,Tophane Rize,283
+53,Rize,bim,bim-Q969,Tophane  Rize,347
+53,Rize,sok,sok-8317,Rize Tophane,351
+53,Rize,bim,bim-2704,Dalyan  Rize,401
+53,Rize,tarim_kredi,tarim_kredi-7103,Rize Merkez Tophane Gür,407
+53,Rize,a101,a101-I365,Santral Sokak Merkez Rize,449
+53,Rize,migros,migros-8207,Mjet Çarşı Rize,516
+53,Rize,sok,sok-6823,Rize Ziraat Yokuşu,722
+53,Rize,tarim_kredi,tarim_kredi-6733,Rize Merkez Dağdibi,873
+53,Rize,migros,migros-6410,Şimal Avm Rize Mm Migros,894
+53,Rize,carrefour,carrefour-3575,Rıze Merkez Süper,1708
+54,Sakarya,a101,a101-9238,Kirişhane Adapazarı Sakarya,328
+54,Sakarya,bim,bim-5696,Mithatpaşaserdivansakarya,349
+54,Sakarya,tarim_kredi,tarim_kredi-6141,Sakarya Serdivan Kirişhane,514
+54,Sakarya,sok,sok-6549,Serdivan Altınova,611
+54,Sakarya,a101,a101-F257,Neva Serdivan Sakarya,694
+54,Sakarya,hakmar,hakmar-5419,Adnan Menderes  Adapazarı,703
+54,Sakarya,hakmar,hakmar-5881,Adakuleadapazarı,883
+54,Sakarya,sok,sok-11809,Serdivan Bahçelievler Mah,884
+54,Sakarya,migros,migros-6668,Bahçelievler Mah Sakarya M,904
+54,Sakarya,bim,bim-J863,32 Evlerserdivansakarya,981
+54,Sakarya,migros,migros-4901,Altınova Sakarya Mmm Migros,985
+54,Sakarya,tarim_kredi,tarim_kredi-6338,Sakarya Hızırtepe,1094
+54,Sakarya,carrefour,carrefour-3754,Adapazarı Agora Avm,2010
+54,Sakarya,carrefour,carrefour-3604,Adapazarı Serdıvan Cadde 54 Sü,2086
+55,Samsun,bim,bim-3457,Subaşı  Ilkadım  Samsun,121
+55,Samsun,tarim_kredi,tarim_kredi-5175,Samsun Unkapanı Market,237
+55,Samsun,a101,a101-C780,Kurşunlu Ilkadım Samsun,238
+55,Samsun,a101,a101-2490,Unkapanı Ilkadım Samsun,275
+55,Samsun,sok,sok-5630,Samsun Ulugazi Mgz,320
+55,Samsun,bim,bim-D257,Saitbey  Ilkadım  Samsun,351
+55,Samsun,migros,migros-3832,Bulvar Samsun M Migros,380
+55,Samsun,sok,sok-2634,Samsun Hançerli,497
+55,Samsun,tarim_kredi,tarim_kredi-5011,Samsun Market,566
+55,Samsun,migros,migros-7799,Cumhuriyet Meydanı Samsun M,792
+55,Samsun,carrefour,carrefour-3697,Samsun Gürbüz,1422
+55,Samsun,carrefour,carrefour-3031,Samsun Atakum Süper,6058
+56,Siirt,a101,a101-J682,Öğretmenler  Evi Merkez Siirt,463
+56,Siirt,bim,bim-K579,Cengiz Topel  Merkez  Siirt,485
+56,Siirt,bim,bim-R620,Alan  Merkez  Siirt,521
+56,Siirt,a101,a101-F401,Medine Caddesi Merkez Siirt,600
+56,Siirt,sok,sok-7605,Siirt Cengiz Topel Cad,695
+56,Siirt,sok,sok-11791,Siirt Yeni Mahalle,699
+56,Siirt,tarim_kredi,tarim_kredi-7635,Siirt Merkez Bankalar,749
+56,Siirt,migros,migros-3910,Andera Park Siirt Mm Migros,827
+56,Siirt,migros,migros-6441,Mjet Siirt Hastane,1424
+56,Siirt,tarim_kredi,tarim_kredi-6196,Siirt Merkez Yeşilvadi,1822
+57,Sinop,sok,sok-12340,Sinop Yağmur,77
+57,Sinop,bim,bim-Q406,Aşıklar  Sinop,81
+57,Sinop,a101,a101-F538,Ahmet Örs Merkez Sinop,132
+57,Sinop,sok,sok-9568,Sinop Okulaltı,204
+57,Sinop,migros,migros-5288,Mjet Liman Sinop,287
+57,Sinop,a101,a101-8773,Zeytinlik Sokak Merkez Sinop,412
+57,Sinop,bim,bim-Q405,Meydan  Sinop,437
+57,Sinop,carrefour,carrefour-3642,Sınop Sahıl,486
+57,Sinop,migros,migros-4968,Enver Bahadır Cad Sinop M,548
+57,Sinop,tarim_kredi,tarim_kredi-7283,Sinop Merkez Yakamoz,697
+57,Sinop,tarim_kredi,tarim_kredi-5655,Sinop Merkez Gelincik,1817
+58,Sivas,a101,a101-E550,Yeni Çifte Minare Merkez Sivas,91
+58,Sivas,a101,a101-8706,Paşabey Merkez Sivas,237
+58,Sivas,bim,bim-8728,Uluanaksivas,282
+58,Sivas,bim,bim-8708,Paşabeysivas,323
+58,Sivas,sok,sok-9131,Sivas Yahyabey,360
+58,Sivas,sok,sok-13692,Sivas Mşehit Akyüz,528
+58,Sivas,tarim_kredi,tarim_kredi-6447,Sivas Merkez Kazancılar,804
+58,Sivas,migros,migros-6506,Mjet Istasyon Cad Sivas,866
+58,Sivas,migros,migros-925,Sivas Mmm Migros,873
+58,Sivas,tarim_kredi,tarim_kredi-5452,Sivas Merkez Buruciye,923
+59,Tekirdağ,sok,sok-4398,Şok Hastane Mağazası,66
+59,Tekirdağ,sok,sok-6537,Tekirdağ Soğukkuyu,100
+59,Tekirdağ,tarim_kredi,tarim_kredi-6887,Tekirdağ Süleymanpaşa Gündoğdu,121
+59,Tekirdağ,bim,bim-C450,Soğukkuyusüleymanpaşatekirda,203
+59,Tekirdağ,a101,a101-2984,Soğukkuyu Süleymanpaşa Tekirdağ,207
+59,Tekirdağ,bim,bim-D753,Sigortasüleymanpaşatekirdağ,248
+59,Tekirdağ,a101,a101-I103,Sgk Süleymanpaşa Tekirdağ,279
+59,Tekirdağ,tarim_kredi,tarim_kredi-5234,Tekirdağ Muratlı Market,346
+59,Tekirdağ,carrefour,carrefour-1024,Tekırdağ Eroğlu Hıper,1306
+59,Tekirdağ,migros,migros-7756,Çiftlikönü S Paşa Tekirdağ M,1333
+59,Tekirdağ,migros,migros-6245,Mjet Baykallar Tekirdağ,1496
+59,Tekirdağ,carrefour,carrefour-5327,Tekırdağ Değırmenaltı Mını,5158
+60,Tokat,migros,migros-8989,Taşhan Kale Önü Tokat M Migros,234
+60,Tokat,bim,bim-8759,Alipaşatokat,302
+60,Tokat,a101,a101-6615,Hızarhane Merkez Tokat,390
+60,Tokat,bim,bim-8752,Gülbahartokat,403
+60,Tokat,tarim_kredi,tarim_kredi-6960,Tokat Merkez Yarahmet,408
+60,Tokat,sok,sok-2469,Tokat Meydan,440
+60,Tokat,sok,sok-12678,Tokat Neris,461
+60,Tokat,a101,a101-6790,Semerkant Merkez Tokat,544
+60,Tokat,migros,migros-7907,Gop Tokat Mm Migros,1038
+60,Tokat,tarim_kredi,tarim_kredi-6559,Tokat Merkez Behzat Bulvarı,1227
+61,Trabzon,bim,bim-O227,Hacı Kasım  Trabzon,319
+61,Trabzon,sok,sok-12789,Trabzon Cuma,327
+61,Trabzon,a101,a101-5369,1 Nolu Erdoğdu Trabzon,381
+61,Trabzon,bim,bim-5285,Bahçecik Mah  Trabzon,390
+61,Trabzon,sok,sok-6145,Trabzon Atapark Mağazası,420
+61,Trabzon,migros,migros-8449,Mjet Yavuz Selim Blv Trabzon,457
+61,Trabzon,tarim_kredi,tarim_kredi-6129,Trabzon Ortahisar Bahçecik,536
+61,Trabzon,a101,a101-7595,Yeni Cuma Mah Ortahisar Trabzon,580
+61,Trabzon,tarim_kredi,tarim_kredi-7172,Trabzon Ortahisar Yalı,1069
+61,Trabzon,migros,migros-1147,Trabzon Mmm Migros,1548
+62,Tunceli,a101,a101-C079,Çetin Emeç Merkez Tunceli,432
+62,Tunceli,sok,sok-13009,Tunceli Esentepe,500
+62,Tunceli,sok,sok-7602,Tunceli Çağdaş Sitesi,587
+62,Tunceli,a101,a101-H443,Alparslan Merkez Tunceli,798
+62,Tunceli,migros,migros-7360,Güneş Tunceli M Migros,812
+62,Tunceli,tarim_kredi,tarim_kredi-7169,Tunceli Merkez Kıbrıs,848
+62,Tunceli,bim,bim-Q613,Moğultay  Tunceli,857
+62,Tunceli,bim,bim-8645,Park  Tunceli,953
+62,Tunceli,migros,migros-5831,Tunceli M Migros,2421
+62,Tunceli,tarim_kredi,tarim_kredi-5638,Tunceli Merkez,4001
+63,Şanlıurfa,bim,bim-9072,Vilayethaliliyeşanlıurfa,357
+63,Şanlıurfa,sok,sok-9875,Şanlıurfa Şair Nabi,484
+63,Şanlıurfa,a101,a101-L093,Bamyasuyu Haliliye Şanlıurfa,510
+63,Şanlıurfa,bim,bim-O238,Bamyasuyuhaliliyeşanlıurfa,536
+63,Şanlıurfa,a101,a101-H746,Şah Sultan Haliliye Şanlıurfa,586
+63,Şanlıurfa,migros,migros-5051,Novada Şanlıurfa Mm Migros,660
+63,Şanlıurfa,sok,sok-14185,Şanlıurfa Refahiye,665
+63,Şanlıurfa,tarim_kredi,tarim_kredi-6169,Şanlıurfa Haliliye Bahçelievler,719
+63,Şanlıurfa,migros,migros-6835,Mjet Şanlıurfa Poldem,1202
+63,Şanlıurfa,tarim_kredi,tarim_kredi-6077,Şanlıurfa Haliliye Karşıyaka,3330
+64,Uşak,bim,bim-B743,Halı Pazarı  Uşak,155
+64,Uşak,a101,a101-9437,Köme Merkez Uşak,165
+64,Uşak,bim,bim-H513,Aybey  Merkez  Uşak,339
+64,Uşak,sok,sok-5425,Uşak Sarayaltı,450
+64,Uşak,a101,a101-G417,Cumhuriyet Mahallesi Merkez Uşak,474
+64,Uşak,migros,migros-3305,Çarşı Uşak Mm Migros,554
+64,Uşak,sok,sok-207,Uşak Durak,706
+64,Uşak,tarim_kredi,tarim_kredi-5829,Uşak Merkez Sarayaltı,845
+64,Uşak,tarim_kredi,tarim_kredi-5583,Uşak Merkez Dikilitaş,1175
+64,Uşak,migros,migros-1094,Karun Avm Uşak Mmm Migros,1737
+65,Van,a101,a101-D060,Orhan Doğan Caddesi Ipekyolu Van,451
+65,Van,bim,bim-T982,Dörtyol Ipekyolu  Van,499
+65,Van,a101,a101-D050,Hidayet Caddesi Ipekyolu Van,541
+65,Van,tarim_kredi,tarim_kredi-7695,Van Ipekyolu Üç Yol,650
+65,Van,sok,sok-10425,Van Sosyal Meskenler,770
+65,Van,bim,bim-P959,Karşıyaka  Van,774
+65,Van,sok,sok-10361,Van Karşıyaka,985
+65,Van,migros,migros-8844,Şerefiye Mh Van M Migros,1129
+65,Van,tarim_kredi,tarim_kredi-7689,Van Ipekyolu Şerefiye,1216
+65,Van,migros,migros-6839,Van Avm Mmm Migros,1676
+66,Yozgat,a101,a101-C164,Çamlık Merkez Yozgat,374
+66,Yozgat,sok,sok-9069,Yozgat Yeni Cami,399
+66,Yozgat,tarim_kredi,tarim_kredi-5932,Yozgat Söğütlüdere,421
+66,Yozgat,bim,bim-6403,Yenicamiyozgat,440
+66,Yozgat,tarim_kredi,tarim_kredi-7618,Yozgat Merkez Medrese,541
+66,Yozgat,a101,a101-2417,Taşköprü Merkez Yozgat,549
+66,Yozgat,bim,bim-O018,Dörtyol  Yozgat,659
+66,Yozgat,migros,migros-7913,Yimpaş Avm Yozgat Mm Migros,811
+66,Yozgat,migros,migros-5159,Novada Avm Yozgat Mm Migros,864
+66,Yozgat,sok,sok-1513,Yozgat Nohutlu,953
+67,Zonguldak,a101,a101-8942,Rüzgarlı Meşe Merkez Zonguldak,225
+67,Zonguldak,sok,sok-9640,Rüzgarlımeşe Anıl Sitesi,242
+67,Zonguldak,bim,bim-C097,Tepebaşızonguldak,425
+67,Zonguldak,sok,sok-11154,Zonguldak Hastane Yanı,426
+67,Zonguldak,a101,a101-7461,Taşocağı Merkez Zonguldak,451
+67,Zonguldak,bim,bim-6069,467evlerzonguldak,502
+67,Zonguldak,tarim_kredi,tarim_kredi-6385,Zonguldak Merkez Karaelmas,653
+67,Zonguldak,migros,migros-6254,Mjet Zonguldak Tepebaşı,705
+67,Zonguldak,migros,migros-8990,Mjet Hastane Zonguldak,726
+67,Zonguldak,tarim_kredi,tarim_kredi-5470,Zonguldak Merkez Soğuksu,1321
+67,Zonguldak,carrefour,carrefour-3566,Zonguldak Demırpark Avm,2791
+68,Aksaray,a101,a101-H003,Kılıçarslan Merkez Aksaray,212
+68,Aksaray,bim,bim-G301,Salıpazarı  Aksaray,306
+68,Aksaray,a101,a101-E120,Buğday Pazarı Merkez Aksaray,341
+68,Aksaray,sok,sok-8839,Aksaray Bahçeli,456
+68,Aksaray,bim,bim-B849,Kurtuluş  Aksaray,460
+68,Aksaray,tarim_kredi,tarim_kredi-5192,Aksaray Market,522
+68,Aksaray,sok,sok-5450,Aksaray Merkez,534
+68,Aksaray,migros,migros-2477,Aksaray Mm Mıgros,743
+68,Aksaray,tarim_kredi,tarim_kredi-7697,Aksaray Merkez Hacı Hasanlı,863
+68,Aksaray,migros,migros-7699,Park Site Aksaray Mm Migros,1871
+69,Bayburt,bim,bim-P996,Yıldız  Bayburt,176
+69,Bayburt,bim,bim-4322,Demirciler  Bayburt,189
+69,Bayburt,a101,a101-7352,Dörtyol Bayburt,205
+69,Bayburt,tarim_kredi,tarim_kredi-5608,Bayburt Merkez Çoruh,255
+69,Bayburt,a101,a101-J436,Tuzcuzade Merkez Bayburt,288
+69,Bayburt,sok,sok-10516,Bayburt Çoruh,319
+69,Bayburt,sok,sok-6556,Bayburt Dedekorkut,323
+69,Bayburt,tarim_kredi,tarim_kredi-7482,Bayburt Merkez Zahiriye,709
+69,Bayburt,migros,migros-6298,Bayburt 1071 Mm Migros,1283
+69,Bayburt,migros,migros-9262,Şingah Mh Bayburt M Migros,1755
+70,Karaman,bim,bim-T433,Yeşilcamikaraman,267
+70,Karaman,bim,bim-D024,Ahmet Yesevi  Karaman,296
+70,Karaman,a101,a101-C662,Ali Efendi Merkez Karaman,345
+70,Karaman,a101,a101-8985,Abbas Merkez Karaman,361
+70,Karaman,sok,sok-10944,Karaman Merkez Mut Cad,382
+70,Karaman,sok,sok-8539,Karaman Tapucak,808
+70,Karaman,tarim_kredi,tarim_kredi-5139,Karaman Merkez Market,858
+70,Karaman,tarim_kredi,tarim_kredi-5278,Karaman Yunuskent Market,863
+70,Karaman,migros,migros-2482,Karaman Mm Mıgros,1543
+70,Karaman,migros,migros-6135,Karaman Dereköy Yolu Cad M,2258
+71,Kırıkkale,a101,a101-I012,Halil Bey Merkez Kırıkkale,121
+71,Kırıkkale,bim,bim-J997,Meteoroloji  Kırıkkale,153
+71,Kırıkkale,migros,migros-8925,Atürkeş Blv Kırıkkale M,198
+71,Kırıkkale,a101,a101-E872,Hamit Kaplan Merkez Kırıkkale,210
+71,Kırıkkale,sok,sok-1170,Kırıkkale Gürler,213
+71,Kırıkkale,bim,bim-C851,Gürler  Kırıkkale,350
+71,Kırıkkale,sok,sok-12684,Kırıkkale Andiç,367
+71,Kırıkkale,tarim_kredi,tarim_kredi-7524,Kırıkkale Merkez Etiler,506
+71,Kırıkkale,tarim_kredi,tarim_kredi-5120,Kırıkkale Kurtuluş Market,688
+71,Kırıkkale,carrefour,carrefour-3574,Kırıkkale Süper Süper,773
+71,Kırıkkale,migros,migros-1792,Atatürk Bulvarı Kırıkkale M,1414
+72,Batman,a101,a101-J070,Tüpraş Merkez Batman,651
+72,Batman,bim,bim-O529,Turgut Özal  Merkez  Batman,712
+72,Batman,a101,a101-G312,Postane Merkez Batman,716
+72,Batman,bim,bim-H013,Meydan  Merkez  Batman,718
+72,Batman,sok,sok-8183,Batman Çamlıtepe,895
+72,Batman,sok,sok-5627,Batman Raman Mgz,899
+72,Batman,tarim_kredi,tarim_kredi-7669,Batman Merkez Tpao,952
+72,Batman,tarim_kredi,tarim_kredi-7638,Batman Merkez Oruç,1154
+72,Batman,migros,migros-1466,Batman Mm Migros,1257
+72,Batman,migros,migros-8095,Fatih Mahbatman M Migros,1860
+73,Şırnak,a101,a101-I020,Şehri Nuh Merkez Şırnak,218
+73,Şırnak,migros,migros-7158,Şırnak Mm Migros,255
+73,Şırnak,bim,bim-O024,Yeşilyurt  Merkez  Şırnak,305
+73,Şırnak,sok,sok-3025,Şırnak Gazipaşa,334
+73,Şırnak,bim,bim-H033,Yıldız  Merkez  Şırnak,369
+73,Şırnak,a101,a101-0609,Vakıfkent Merkez Şırnak,375
+73,Şırnak,tarim_kredi,tarim_kredi-6363,Şırnak Merkez,449
+73,Şırnak,migros,migros-9800,Mjet Aydınlıkevler Mh Şırnak,501
+73,Şırnak,sok,sok-10912,Şırnak Lise Cad,724
+74,Bartın,sok,sok-12343,Bartın Yukarı Çarşı,87
+74,Bartın,sok,sok-2193,Hendekyanı Bartın,194
+74,Bartın,a101,a101-7029,Itfaiye Bartın,310
+74,Bartın,a101,a101-7075,Orta Mahbartın,317
+74,Bartın,bim,bim-K178,Yalıbartın,403
+74,Bartın,bim,bim-K155,Kemerköprübartın,410
+74,Bartın,tarim_kredi,tarim_kredi-7248,Bartın Merkez Orduyeri,1008
+74,Bartın,tarim_kredi,tarim_kredi-5468,Bartın Merkez Gölbucağı,1023
+74,Bartın,migros,migros-7267,Mjet Gölbucağı Bartın,1049
+74,Bartın,migros,migros-8196,Valilik Bartın M Migros,1249
+75,Ardahan,a101,a101-4948,Karagöl Ardahan,96
+75,Ardahan,bim,bim-H203,23 Şubat  Ardahan,131
+75,Ardahan,sok,sok-6351,Ardahan Kaptanpaşa,142
+75,Ardahan,migros,migros-9115,Karagöl Mh Ardahan M Migros,150
+75,Ardahan,sok,sok-11301,Ardahan Lise Cad,195
+75,Ardahan,bim,bim-H183,Kaptanpaşa  Ardahan,202
+75,Ardahan,a101,a101-C731,Koca Mustafa Paşa Merkez Ardahan,226
+75,Ardahan,tarim_kredi,tarim_kredi-6023,Ardahan Merkez,258
+75,Ardahan,tarim_kredi,tarim_kredi-6412,Ardahan Merkez Karagöl,318
+75,Ardahan,migros,migros-5823,Ardahan M Migros,492
+76,Iğdır,sok,sok-11514,Iğdır Zümrüt,78
+76,Iğdır,migros,migros-1905,Iğdır Mm Migros,163
+76,Iğdır,a101,a101-C155,Sarraf Merkez Iğdır,205
+76,Iğdır,a101,a101-G318,Söğütlü Merkez Iğdır,209
+76,Iğdır,bim,bim-H221,Söğütlü  Iğdır,216
+76,Iğdır,bim,bim-J450,Sadık Ahmet  Iğdır,236
+76,Iğdır,sok,sok-12061,Iğdır Yıldırım,276
+76,Iğdır,migros,migros-5312,Topçular Iğdır M Migros,375
+76,Iğdır,tarim_kredi,tarim_kredi-5925,Iğdır Merkez Kültür,456
+76,Iğdır,tarim_kredi,tarim_kredi-5912,Iğdır Merkez Atatürk,580
+77,Yalova,a101,a101-C383,Mehmet Durman Sok Merkez Yalova,171
+77,Yalova,sok,sok-8090,Yalova Dere Mahallesi,176
+77,Yalova,sok,sok-9237,Yalova Dere Aydoğan,258
+77,Yalova,migros,migros-9880,Mjet Vatan Caddesi Yalova,267
+77,Yalova,hakmar,hakmar-5739,Iyisu  Yalova,293
+77,Yalova,a101,a101-H135,Yesari Asım Sok Merkez Yalova,302
+77,Yalova,bim,bim-R547,Safranyolu  Yalova,315
+77,Yalova,bim,bim-R538,Vatan Cad  Yalova,337
+77,Yalova,hakmar,hakmar-5660,Radar  Yalova,477
+77,Yalova,migros,migros-7127,Çarşı Yalova M Migros,672
+77,Yalova,tarim_kredi,tarim_kredi-5801,Yalova Merkez Rahmi Üstel,808
+77,Yalova,carrefour,carrefour-3771,Yalova Rahmı Üstel Cad,1009
+77,Yalova,tarim_kredi,tarim_kredi-6444,Yalova Merkez Vatan,1196
+77,Yalova,carrefour,carrefour-3205,Yalova Star Avm S Süper,1289
+78,Karabük,migros,migros-4325,Kulepark Karabük Mm Migros,76
+78,Karabük,sok,sok-5944,Karabük 200evler,213
+78,Karabük,bim,bim-U486,Alparslankarabük,232
+78,Karabük,a101,a101-F753,Safir Merkez Karabük,339
+78,Karabük,a101,a101-E361,Ergenekon Merkez Karabük,340
+78,Karabük,bim,bim-O744,Şehirpark  Karabük,404
+78,Karabük,tarim_kredi,tarim_kredi-5590,Karabük Merkez,417
+78,Karabük,sok,sok-437,Karabük Şirinevler,540
+78,Karabük,migros,migros-6507,Mjet Kıbrıs Caddesi Karabük,1099
+78,Karabük,carrefour,carrefour-3026,Karabük 2as Süper,1108
+78,Karabük,tarim_kredi,tarim_kredi-6500,Karabük Merkez Kayabaşı,1917
+78,Karabük,carrefour,carrefour-5207,Karabük 100 Yıl Mını,4392
+79,Kilis,bim,bim-5494,Ptt  Kilis,250
+79,Kilis,bim,bim-U701,Demirciler  Merkez  Kilis,325
+79,Kilis,a101,a101-G846,Çarşı Merkez Kilis,612
+79,Kilis,migros,migros-7841,Mjet Cumhuriyet Cad Kilis,814
+79,Kilis,a101,a101-F643,Fabrika Merkez Kilis,948
+79,Kilis,sok,sok-11105,Kilis Salı Pazarı,976
+79,Kilis,sok,sok-7983,Kilis Hürriyet,1094
+79,Kilis,tarim_kredi,tarim_kredi-6198,Kilis Merkez Okullar,1267
+79,Kilis,tarim_kredi,tarim_kredi-5783,Kilis Merkez,1454
+79,Kilis,migros,migros-5893,Kilis M Migros,1769
+80,Osmaniye,sok,sok-6755,Osmaniye Çarşı,315
+80,Osmaniye,sok,sok-8068,Osmaniye Yeni Istasyon,354
+80,Osmaniye,tarim_kredi,tarim_kredi-6432,Osmaniye Merkez Istasyon,379
+80,Osmaniye,a101,a101-K887,Alibeyli Merkez Osmaniye,403
+80,Osmaniye,bim,bim-Q654,Musa Şahin  Osmaniye,429
+80,Osmaniye,a101,a101-H954,Kemal Satır Merkez Osmaniye,469
+80,Osmaniye,migros,migros-1909,Osmaniye Mm Migros,524
+80,Osmaniye,migros,migros-5225,Mjet Raufbey Mah Osmaniye,529
+80,Osmaniye,tarim_kredi,tarim_kredi-5429,Osmaniye Merkez Hacı Osmanlı,617
+80,Osmaniye,bim,bim-R115,Yeni Esenevler  Merkez  Osmaniye,661
+81,Düzce,bim,bim-8542,Parkdüzce,113
+81,Düzce,sok,sok-6540,Düzce Rasim Betir Paşa,181
+81,Düzce,sok,sok-6831,Düzce Mansur Bayram Cadde,264
+81,Düzce,a101,a101-2078,Şerefiye Düzce,393
+81,Düzce,migros,migros-7156,Düzce M Migros,453
+81,Düzce,bim,bim-6042,Merkezdüzce,571
+81,Düzce,a101,a101-6386,Kuyumcuzade Düzce,581
+81,Düzce,tarim_kredi,tarim_kredi-7176,Düzce Merkez Aydınpınar,1082
+81,Düzce,tarim_kredi,tarim_kredi-5032,Düzce Cedidiye Market,1122
+81,Düzce,carrefour,carrefour-5208,Düzce Memursen Mını,1130
+81,Düzce,migros,migros-6345,Kültür Mahallesi Düzce Mmm,1201
+81,Düzce,hakmar,hakmar-5685,Tütüncüoğlu  Düzce,1271
+81,Düzce,carrefour,carrefour-3010,Düzce Süper,1292
+81,Düzce,hakmar,hakmar-5757,Memursen  Düzce,1604

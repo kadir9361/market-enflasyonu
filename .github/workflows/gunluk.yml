@@ -1,0 +1,48 @@
+name: Günlük fiyat toplama
+
+on:
+  schedule:
+    - cron: "0 7 * * *"   # her gün 10:00 (Türkiye saati)
+  workflow_dispatch:
+    inputs:
+      iller:
+        description: "Virgülle plaka listesi (boş = tüm iller)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: gunluk
+  cancel-in-progress: false
+
+jobs:
+  topla:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      matrix:
+        parca: [1, 2, 3, 4]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Fiyatları topla
+        env:
+          ILLER: ${{ github.event.inputs.iller }}
+        run: |
+          if [ -n "$ILLER" ]; then
+            python scripts/topla.py --iller "$ILLER" --parca ${{ matrix.parca }}/4
+          else
+            python scripts/topla.py --parca ${{ matrix.parca }}/4
+          fi
+      - name: Kaydet
+        run: |
+          git config user.name "fiyat-botu"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          git commit -m "Fiyatlar: $(TZ=Europe/Istanbul date +%F) parça ${{ matrix.parca }}" || exit 0
+          for i in 1 2 3 4 5; do git pull --rebase && git push && break; sleep $((RANDOM % 20 + 5)); done
